@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<!--
+  ============================================================
+  WebGercep — Website Promosi Layanan Jasa Pembuatan Website
+  ============================================================
+  Pencipta     : Tim WebGercep
+  Tahun Cipta  : 2026
+  Tempat Cipta : Surabaya, Jawa Timur, Indonesia
+  Lisensi      : © 2026 WebGercep. Hak Cipta Dilindungi.
+                 Karya orisinal, dibuat dari awal tanpa template
+                 pihak ketiga. Dilindungi UU No. 28 Tahun 2014
+                 tentang Hak Cipta. Dilarang menggandakan,
+                 mendistribusikan, atau memodifikasi tanpa izin.
+  ============================================================
+-->
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebGercep — Website Cepat, Harga Bersahabat</title>
+
+    <meta name="author" content="Tim WebGercep">
+    <meta name="description" content="WebGercep — Jasa pembuatan website cepat dan terjangkau untuk mahasiswa dan UMKM Indonesia. Dibuat dengan cinta di Surabaya.">
+    <meta name="keywords" content="jasa website murah, website mahasiswa, website UMKM, undangan digital, landing page, company profile, surabaya">
+    <meta name="copyright" content="© 2026 WebGercep. Hak Cipta Dilindungi.">
+    <meta name="creation-date" content="2026">
+    <meta name="theme-color" content="#3D2DF5">
+
+    <meta property="og:title" content="WebGercep — Website Cepat, Harga Bersahabat">
+    <meta property="og:description" content="Jasa pembuatan website cepat dan terjangkau untuk mahasiswa dan UMKM Indonesia.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="id_ID">
+
+    <link rel="icon" type="image/svg+xml" href="Asset/webgercep-konsep-c.svg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Scroll Progress Bar (signature element WebGercep) -->
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <!-- Custom Cursor Follower (lightning bolt — signature WebGercep) -->
+    <div class="cursor-bolt" id="cursorBolt" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22">
+            <polygon points="13,2 4,14 11,14 9,22 20,9 13,9 15,2" />
+        </svg>
+    </div>
+
+    <nav id="mainNav">
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="Asset/webgercep-konsep-c.svg" alt="WebGercep Logo">
+                <span>WebGercep</span>
+            </div>
+            <div class="nav-links" id="navLinks">
+                <button onclick="nav('beranda')" id="btn-beranda" class="active">Beranda</button>
+                <button onclick="nav('harga')" id="btn-harga">Harga</button>
+                <button onclick="nav('portofolio')" id="btn-portofolio">Portofolio</button>
+                <button onclick="nav('testimoni')" id="btn-testimoni">Testimoni</button>
+                <button onclick="nav('faq')" id="btn-faq">FAQ</button>
+                <a href="#" class="btn-pesan">Pesan Sekarang <span class="arrow">→</span></a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Buka menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Beranda -->
+    <section id="beranda" class="active">
+        <div class="container">
+
+            <!-- HERO: Asymmetric Split Layout (signature WebGercep) -->
+            <div class="hero hero-split">
+                <div class="hero-left">
+                    <div class="hero-badge">
+                        <span class="bolt">⚡</span> Untuk Mahasiswa &amp; UMKM Indonesia
+                    </div>
+                    <h1>Website kamu, siap dalam hitungan <em>hari</em> — bukan bulan.</h1>
+                    <p>WebGercep mengerjakan website profesional dengan harga yang bisa dijangkau mahasiswa. Cepat
+                        dan sesuai kebutuhan.</p>
+                    <div class="hero-btns">
+                        <button class="btn btn-primary" onclick="nav('harga')">Lihat Harga</button>
+                        <button class="btn btn-outline" onclick="nav('portofolio')">Lihat Portofolio</button>
+                    </div>
+                    <div class="hero-mini-stats">
+                        <span><strong>50+</strong> proyek</span>
+                        <span class="dot">·</span>
+                        <span><strong>&lt;7</strong> hari</span>
+                        <span class="dot">·</span>
+                        <span><strong>100%</strong> puas</span>
+                    </div>
+                </div>
+
+                <!-- Floating cards: tanda tangan visual WebGercep -->
+                <div class="hero-right" aria-hidden="true">
+                    <div class="float-card float-card-1">
+                        <div class="float-card-bar">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <img src="Asset/foto produk/Portofolio Company Profile.png" alt="">
+                        <div class="float-card-tag">Landing Page</div>
+                    </div>
+                    <div class="float-card float-card-2">
+                        <div class="float-card-bar">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <img src="Asset/foto produk/Portofolio Undangan Pernikahan.png" alt="">
+                        <div class="float-card-tag">Undangan</div>
+                    </div>
+                    <div class="float-card float-card-3">
+                        <div class="float-card-bar">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <img src="Asset/foto produk/Portofolio himpunan.png" alt="">
+                        <div class="float-card-tag">Komunitas</div>
+                    </div>
+                    <div class="hero-glow"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Gercep Ticker (signature WebGercep) -->
+        <div class="ticker-wrapper" aria-hidden="true">
+            <div class="ticker-track">
+                <div class="ticker-group">
+                    <span class="ticker-item">⚡ WEBSITE CEPAT</span>
+                    <span class="ticker-dot">●</span>
+                    <span class="ticker-item">HARGA BERSAHABAT</span>
+                    <span class="ticker-dot">●</span>
+                    <span class="ticker-item">UNTUK MAHASISWA</span>
+                    <span class="ticker-dot">●</span>
+                    <span class="ticker-item">UNTUK UMKM</span>
+                    <span class="ticker-dot">●</span>
+                    <span class="ticker-item">⚡ DIBUAT DI SURABAYA</span>
+                    <span class="ticker-dot">●</span>
+                </div>
+                <div class="ticker-group" aria-hidden="true">
+                    <span class="ticker-item">⚡ WEBSITE CEPAT</span>
+                    <span class="ticker-dot">●</span>
+                    <span class="ticker-item">HARGA BERSAHABAT</span>
+                    <span class="ticker-dot">●</span>
+                    <span class="ticker-item">UNTUK MAHASISWA</span>
+                    <span class="ticker-dot">●</span>
+                    <span class="ticker-item">UNTUK UMKM</span>
+                    <span class="ticker-dot">●</span>
+                    <span class="ticker-item">⚡ DIBUAT DI SURABAYA</span>
+                    <span class="ticker-dot">●</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="stats-container">
+            <div class="container stats">
+                <div class="stat-item">
+                    <h3 class="counter" data-target="50" data-suffix="+">0</h3>
+                    <p>Proyek selesai</p>
+                </div>
+                <div class="stat-item">
+                    <h3><span class="counter" data-target="7" data-prefix="&lt; ">0</span><span class="stat-unit"> hari</span></h3>
+                    <p>Rata-rata pengerjaan</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="counter" data-target="100" data-suffix="%">0</h3>
+                    <p>Klien puas</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+
+            <div class="section-head">
+                <span class="kicker">// Layanan</span>
+                <h2>Apa yang kami kerjakan.</h2>
+            </div>
+            <div class="grid">
+                <div class="card service-card">
+                    <div class="card-icon-wrap"><div class="card-icon">💬</div></div>
+                    <h3>Website Forum / Komunitas / Organisasi</h3>
+                </div>
+                <div class="card service-card">
+                    <div class="card-icon-wrap"><div class="card-icon">✍️</div></div>
+                    <h3>Website Blog</h3>
+                </div>
+                <div class="card service-card">
+                    <div class="badge badge-trending">Trending</div>
+                    <div class="card-icon-wrap"><div class="card-icon">💍</div></div>
+                    <h3>Website Undangan Digital Pernikahan</h3>
+                </div>
+                <div class="card service-card">
+                    <div class="card-icon-wrap"><div class="card-icon">🎨</div></div>
+                    <h3>Website Portofolio Kreatif</h3>
+                </div>
+                <div class="card service-card">
+                    <div class="card-icon-wrap"><div class="card-icon">🚀</div></div>
+                    <h3>Company Profile / Landing Page Produk</h3>
+                </div>
+                <div class="card coming-soon">
+                    <div class="card-icon-wrap"><div class="card-icon">✨</div></div>
+                    <h3>Layanan lainnya segera hadir</h3>
+                </div>
+            </div>
+
+            <div class="section-head">
+                <span class="kicker">// Keunggulan</span>
+                <h2>Kenapa pilih WebGercep?</h2>
+            </div>
+            <div class="grid grid-features">
+                <div class="feature">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Cepat</h3>
+                    <p>Pengerjaan mulai 24 jam, selesai 3–7 hari</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">💰</div>
+                    <h3>Terjangkau</h3>
+                    <p>Mulai Rp100.000, tanpa biaya tersembunyi</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🤝</div>
+                    <h3>Komunikatif</h3>
+                    <p>Update harian, revisi termasuk paket</p>
+                </div>
+            </div>
+
+            <div class="banner-cta">
+                <div class="banner-cta-bg" aria-hidden="true"></div>
+                <h2>Siap punya website?</h2>
+                <p>Konsultasi gratis, tidak ada kewajiban.</p>
+                <a href="#" class="btn btn-accent">Chat WhatsApp <span class="arrow">→</span></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Harga -->
+    <section id="harga">
+        <div class="container">
+            <div class="section-head center">
+                <span class="kicker">// Harga</span>
+                <h1>Harga yang masuk akal untuk semua ukuran.</h1>
+                <p>Semua paket sudah termasuk revisi dan konsultasi gratis.</p>
+            </div>
+
+            <div class="grid pricing-grid">
+                <div class="card pricing-card">
+                    <h3>Website Blog</h3>
+                    <div class="price">Rp 100.000</div>
+                    <table>
+                        <tr>
+                            <td>Fitur Utama</td>
+                            <td>Desain bersih, hingga 5 halaman, form kontak, responsif</td>
+                        </tr>
+                        <tr>
+                            <td>Revisi</td>
+                            <td>1x</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="card pricing-card">
+                    <h3>Website Portofolio Kreatif</h3>
+                    <div class="price">Rp 150.000</div>
+                    <table>
+                        <tr>
+                            <td>Fitur Utama</td>
+                            <td>Galeri karya, halaman about, integrasi sosmed, animasi</td>
+                        </tr>
+                        <tr>
+                            <td>Revisi</td>
+                            <td>2x</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="card pricing-card terpopuler">
+                    <div class="badge badge-popular">⭐ Terpopuler</div>
+                    <h3>Landing Page / Company Profile</h3>
+                    <div class="price">Rp 200.000</div>
+                    <table>
+                        <tr>
+                            <td>Fitur Utama</td>
+                            <td>Desain profesional, halaman produk/layanan, SEO dasar</td>
+                        </tr>
+                        <tr>
+                            <td>Revisi</td>
+                            <td>3x</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="card pricing-card">
+                    <h3>Website Undangan Digital</h3>
+                    <div class="price">Rp 250.000</div>
+                    <table>
+                        <tr>
+                            <td>Fitur Utama</td>
+                            <td>Template elegan, countdown, RSVP online, galeri foto</td>
+                        </tr>
+                        <tr>
+                            <td>Revisi</td>
+                            <td>3x</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="card pricing-card">
+                    <h3>Website Komunitas / Organisasi</h3>
+                    <div class="price">Rp 350.000</div>
+                    <table>
+                        <tr>
+                            <td>Fitur Utama</td>
+                            <td>Beranda organisasi, direktori anggota, halaman berita</td>
+                        </tr>
+                        <tr>
+                            <td>Revisi</td>
+                            <td>5x</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="card pricing-card">
+                    <h3>Website Komunitas + Panel Admin</h3>
+                    <div class="price">Rp 500.000</div>
+                    <table>
+                        <tr>
+                            <td>Fitur Utama</td>
+                            <td>Semua fitur komunitas + login anggota + admin panel</td>
+                        </tr>
+                        <tr>
+                            <td>Revisi</td>
+                            <td>Unlimited 30 hari</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+
+            <div class="catatan">
+                <h4>📝 Catatan Harga:</h4>
+                <ul>
+                    <li>Harga adalah harga dasar, fitur tambahan bisa didiskusikan</li>
+                    <li>DP 50% sebelum pengerjaan, pelunasan setelah selesai</li>
+                    <li>Domain &amp; hosting tidak termasuk (bisa dibantu setup)</li>
+                    <li>Konsultasi GRATIS</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portofolio -->
+    <section id="portofolio">
+        <div class="container">
+            <div class="section-head center">
+                <span class="kicker">// Portofolio</span>
+                <h1>Proyek yang sudah kami kerjakan.</h1>
+            </div>
+
+            <!-- Filter Tabs (signature interactive WebGercep) -->
+            <div class="filter-tabs" role="tablist">
+                <button class="filter-tab active" data-filter="all" role="tab">Semua</button>
+                <button class="filter-tab" data-filter="landing" role="tab">Landing Page</button>
+                <button class="filter-tab" data-filter="komunitas" role="tab">Komunitas</button>
+                <button class="filter-tab" data-filter="undangan" role="tab">Undangan</button>
+            </div>
+
+            <div class="grid portfolio-grid">
+                <div class="card portfolio-card" data-category="landing">
+                    <div class="portfolio-img-wrap">
+                        <img src="Asset/foto produk/Portofolio Company Profile.png" alt="Produk Kopi Lokal">
+                        <div class="portfolio-overlay">
+                            <span>Lihat detail →</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <span class="cat-badge">Landing Page</span>
+                        <h3>Produk Kopi Lokal — Kopi Nusara</h3>
+                        <p>Landing page UMKM kopi dengan formulir pre-order</p>
+                        <div class="portfolio-tags">HTML · CSS · JS</div>
+                    </div>
+                </div>
+
+                <div class="card portfolio-card" data-category="komunitas">
+                    <div class="portfolio-img-wrap">
+                        <img src="Asset/foto produk/Portofolio himpunan.png" alt="Website Himpunan">
+                        <div class="portfolio-overlay">
+                            <span>Lihat detail →</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <span class="cat-badge">Komunitas</span>
+                        <h3>Website Himpunan Informatika ITS</h3>
+                        <p>Profil &amp; direktori anggota himpunan mahasiswa</p>
+                        <div class="portfolio-tags">HTML · CSS · JS</div>
+                    </div>
+                </div>
+
+                <div class="card portfolio-card" data-category="undangan">
+                    <div class="portfolio-img-wrap">
+                        <img src="Asset/foto produk/Portofolio Undangan Pernikahan.png" alt="Undangan Pernikahan">
+                        <div class="portfolio-overlay">
+                            <span>Lihat detail →</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <span class="cat-badge">Undangan Pernikahan</span>
+                        <h3>Undangan Digital — Budi &amp; Sari</h3>
+                        <p>Undangan pernikahan interaktif dengan countdown &amp; RSVP</p>
+                        <div class="portfolio-tags">HTML · CSS · JS</div>
+                    </div>
+                </div>
+
+                <div class="card portfolio-card" data-category="undangan">
+                    <div class="portfolio-img-wrap">
+                        <img src="Asset/foto produk/Portofolio undangan Akikah.png" alt="Undangan Akikah">
+                        <div class="portfolio-overlay">
+                            <span>Lihat detail →</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <span class="cat-badge">Undangan Akikah</span>
+                        <h3>Undangan Akikah — Keluarga Rahmat</h3>
+                        <p>Undangan akikah digital dengan info acara dan lokasi</p>
+                        <div class="portfolio-tags">HTML · CSS · JS</div>
+                    </div>
+                </div>
+
+                <div class="card portfolio-card" data-category="undangan">
+                    <div class="portfolio-img-wrap">
+                        <img src="Asset/foto produk/Portofolio undangan ulang tahun.png" alt="Undangan Ulang Tahun">
+                        <div class="portfolio-overlay">
+                            <span>Lihat detail →</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <span class="cat-badge">Undangan Ulang Tahun</span>
+                        <h3>Undangan Ultah — Adzkia 7th</h3>
+                        <p>Undangan ulang tahun interaktif dengan RSVP &amp; countdown</p>
+                        <div class="portfolio-tags">HTML · CSS · JS</div>
+                    </div>
+                </div>
+
+                <div class="card portfolio-card coming-soon" data-category="all">
+                    <div class="portfolio-content portfolio-coming">
+                        <div class="card-icon">👀</div>
+                        <h3>Tunggu proyek selanjutnya</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimoni -->
+    <section id="testimoni">
+        <div class="container">
+            <div class="section-head center">
+                <span class="kicker">// Testimoni</span>
+                <h1>Apa Kata Mereka?</h1>
+                <p>Bukti nyata dari klien yang telah mempercayakan websitenya kepada WebGercep.</p>
+            </div>
+
+            <!-- Featured testimonial layout (1 large + 2 small) -->
+            <div class="testi-featured-grid">
+                <div class="card testi-featured">
+                    <div class="testi-quote-mark" aria-hidden="true">"</div>
+                    <div class="testi-rating">⭐⭐⭐⭐⭐</div>
+                    <p class="testi-body">Luar biasa cepat! Awalnya saya ragu bisa jadi dalam 3 hari, ternyata benar. Desainnya bersih dan
+                        elegan. Penjualan toko saya naik berkat website pre-order ini.</p>
+                    <div class="testi-header">
+                        <div class="testi-avatar">A</div>
+                        <div>
+                            <h4>Andi S.</h4>
+                            <span class="testi-role">Owner Kopi Nusara</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testi-side">
+                    <div class="card testi-small">
+                        <div class="testi-rating">⭐⭐⭐⭐⭐</div>
+                        <p>"Sangat membantu kami yang sedang repot urus nikahan. Timnya sangat responsif, revisi foto prewed
+                            langsung dikerjakan hari itu juga tanpa biaya tambahan. Terima kasih!"</p>
+                        <div class="testi-header">
+                            <div class="testi-avatar avatar-alt">B</div>
+                            <div>
+                                <h4>Budi &amp; Sari</h4>
+                                <span class="testi-role">Klien Undangan Digital</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card testi-small">
+                        <div class="testi-rating">⭐⭐⭐⭐⭐</div>
+                        <p>"Harga sangat bersahabat untuk kantong mahasiswa. Kualitas desain gak murahan, fitur direktori
+                            anggota juga jalan lancar dan sangat mudah digunakan pengurus."</p>
+                        <div class="testi-header">
+                            <div class="testi-avatar avatar-warm">H</div>
+                            <div>
+                                <h4>HIMATIF ITS</h4>
+                                <span class="testi-role">Organisasi Mahasiswa</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+        <div class="container">
+            <div class="section-head center">
+                <span class="kicker">// FAQ</span>
+                <h1>Pertanyaan yang sering ditanyakan.</h1>
+            </div>
+
+            <div class="faq-wrap">
+                <h3 class="faq-category">Umum</h3>
+                <div class="faq-item">
+                    <div class="faq-q" onclick="toggleFaq(this)">Berapa lama pengerjaan? <span class="faq-icon">+</span></div>
+                    <div class="faq-a">3–7 hari kerja. Blog/portofolio sederhana bisa 3 hari. Update progress setiap
+                        hari.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-q" onclick="toggleFaq(this)">Apakah perlu tahu coding? <span class="faq-icon">+</span></div>
+                    <div class="faq-a">Tidak sama sekali. Cukup ceritakan kebutuhan dan inspirasi kamu.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-q" onclick="toggleFaq(this)">Bisa konsultasi dulu? <span class="faq-icon">+</span></div>
+                    <div class="faq-a">Bisa, konsultasi 100% gratis tanpa kewajiban pesan.</div>
+                </div>
+
+                <h3 class="faq-category">Teknis</h3>
+                <div class="faq-item">
+                    <div class="faq-q" onclick="toggleFaq(this)">Apakah bisa dibuka di HP? <span class="faq-icon">+</span></div>
+                    <div class="faq-a">Ya, semua website responsif untuk smartphone, tablet, dan desktop.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-q" onclick="toggleFaq(this)">Domain &amp; hosting termasuk? <span class="faq-icon">+</span></div>
+                    <div class="faq-a">Tidak, tapi bisa dibantu rekomendasikan mulai Rp50.000/tahun.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-q" onclick="toggleFaq(this)">Teknologi apa yang dipakai? <span class="faq-icon">+</span></div>
+                    <div class="faq-a">HTML, CSS, JavaScript untuk yang statis. PHP/Node.js untuk yang butuh backend.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-q" onclick="toggleFaq(this)">Apakah aman dari hacker? <span class="faq-icon">+</span></div>
+                    <div class="faq-a">Kami terapkan praktik keamanan dasar di setiap proyek.</div>
+                </div>
+
+                <h3 class="faq-category">Revisi &amp; Garansi</h3>
+                <div class="faq-item">
+                    <div class="faq-q" onclick="toggleFaq(this)">Berapa kali revisi? <span class="faq-icon">+</span></div>
+                    <div class="faq-a">Sesuai paket, minimal 1x hingga unlimited 30 hari untuk paket tertinggi.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-q" onclick="toggleFaq(this)">Kalau tidak sesuai ekspektasi? <span class="faq-icon">+</span></div>
+                    <div class="faq-a">Kami revisi sampai puas sesuai jumlah revisi di paket. Sebelum mulai selalu minta
+                        brief/referensi.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-q" onclick="toggleFaq(this)">Ada garansi setelah jadi? <span class="faq-icon">+</span></div>
+                    <div class="faq-a">Ada. Garansi bug fix 14 hari setelah website diserahkan, gratis.</div>
+                </div>
+
+                <h3 class="faq-category">Pembayaran</h3>
+                <div class="faq-item">
+                    <div class="faq-q" onclick="toggleFaq(this)">Cara bayarnya? <span class="faq-icon">+</span></div>
+                    <div class="faq-a">DP 50% sebelum mulai, pelunasan 50% setelah selesai. Via BCA, BRI, GoPay, atau
+                        OVO.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-q" onclick="toggleFaq(this)">Ada biaya tersembunyi? <span class="faq-icon">+</span></div>
+                    <div class="faq-a">Tidak ada. Harga final sesuai yang tertera. Fitur di luar scope didiskusikan
+                        dulu.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-q" onclick="toggleFaq(this)">Bisa cicil? <span class="faq-icon">+</span></div>
+                    <div class="faq-a">Untuk proyek di atas Rp300.000 bisa didiskusikan skema 2–3 kali bayar.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-logo">
+                        <img src="Asset/webgercep-konsep-c.svg" alt="WebGercep Logo">
+                        <span>WebGercep</span>
+                    </div>
+                    <p class="footer-tagline">Website Cepat, Harga Bersahabat.</p>
+                    <p class="footer-origin">Dibuat dengan <span class="heart" aria-hidden="true">❤</span> di Surabaya, Indonesia.</p>
+                </div>
+                <div>
+                    <h3>Navigasi</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" onclick="nav('beranda'); return false;">Beranda</a></li>
+                        <li><a href="#" onclick="nav('harga'); return false;">Harga</a></li>
+                        <li><a href="#" onclick="nav('portofolio'); return false;">Portofolio</a></li>
+                        <li><a href="#" onclick="nav('testimoni'); return false;">Testimoni</a></li>
+                        <li><a href="#" onclick="nav('faq'); return false;">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Hubungi Kami</h3>
+                    <ul class="footer-links">
+                        <li>WhatsApp: +62 812 3456 7890</li>
+                        <li>Email: hello@webgercep.id</li>
+                        <li>Instagram: @webgercep</li>
+                    </ul>
+                    <div class="social-icons" aria-label="Media sosial WebGercep">
+                        <a href="#" aria-label="WhatsApp">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                <path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.4 1.3 4.9L2 22l5.3-1.3c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18c-1.5 0-2.9-.4-4.1-1.1l-.3-.2-3 .8.8-3-.2-.3C4.4 15 4 13.5 4 12c0-4.4 3.6-8 8-8s8 3.6 8 8-3.6 8-8 8z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                <path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.2.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.2.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2M12 0C8.7 0 8.3 0 7.1.1 5.8.1 5 .3 4.2.6c-.8.3-1.5.7-2.2 1.4C1.3 2.7.9 3.4.6 4.2.3 5 .1 5.8.1 7.1.1 8.3 0 8.7 0 12s0 3.7.1 4.9c.1 1.3.3 2.1.6 2.9.3.8.7 1.5 1.4 2.2.7.7 1.4 1.1 2.2 1.4.8.3 1.6.5 2.9.6C8.3 24 8.7 24 12 24s3.7 0 4.9-.1c1.3-.1 2.1-.3 2.9-.6.8-.3 1.5-.7 2.2-1.4.7-.7 1.1-1.4 1.4-2.2.3-.8.5-1.6.6-2.9.1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.1-1.3-.3-2.1-.6-2.9-.3-.8-.7-1.5-1.4-2.2C21.3 1.3 20.6.9 19.8.6 19 .3 18.2.1 16.9.1 15.7 0 15.3 0 12 0zm0 5.8c-3.4 0-6.2 2.8-6.2 6.2s2.8 6.2 6.2 6.2 6.2-2.8 6.2-6.2S15.4 5.8 12 5.8zm0 10.3c-2.3 0-4.1-1.8-4.1-4.1S9.7 7.9 12 7.9s4.1 1.8 4.1 4.1-1.8 4.1-4.1 4.1zm6.4-11.9c-.8 0-1.4.6-1.4 1.4 0 .8.6 1.4 1.4 1.4.8 0 1.4-.6 1.4-1.4 0-.8-.6-1.4-1.4-1.4z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Email">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                <path d="M22 6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6zm-2 0l-8 5-8-5h16zm0 12H4V8l8 5 8-5v10z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-bottom-inner">
+                    <p>© 2026 WebGercep · Kecepatan bukan berarti murahan.</p>
+                    <p class="footer-rights">Hak Cipta Dilindungi UU No. 28 Tahun 2014.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
